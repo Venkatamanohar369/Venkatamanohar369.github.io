@@ -230,7 +230,7 @@ footer small{color:#5F5F5F}
 .project.noimg{grid-template-columns:1fr}
 
 /* Thick monochrome outlines on all rounded boxes */
-.panel,.stats,.tilt,.about img,.edu-logo,.mailmenu .menu,.ph{border:2.5px solid var(--outline)}
+.panel,.stats,.mailmenu .menu,.ph{border:2.5px solid var(--outline)}
 .ph,.skills .next{border-style:dashed;border-color:var(--outline)}
 .stats{overflow:hidden}
 .tags span,.facts li,.btn,.theme-btn,.chip-tag,.stick nav a.cta,.badge{border:2px solid var(--outline)}
@@ -277,7 +277,7 @@ html[data-theme="dark"] .cs div{border-top-color:#262626}
 html[data-theme="dark"] .badge{background:#F0F0F0;color:#111111;border-color:var(--outline)}
 html[data-theme="dark"] .stats{background:#141414;border-color:var(--outline);box-shadow:0 2px 4px rgba(0,0,0,.4),0 14px 30px -10px rgba(0,0,0,.55),0 40px 60px -30px rgba(0,0,0,.6)}
 html[data-theme="dark"] .stats div{border-right-color:#262626}
-html[data-theme="dark"] .edu-logo{background:#FFFFFF;border-color:var(--outline)}
+html[data-theme="dark"] .edu-logo{background:#FFFFFF;border-color:#333333}
 html[data-theme="dark"] .mailmenu .menu{background:#181818;border-color:var(--outline);box-shadow:0 18px 36px -12px rgba(0,0,0,.8)}
 html[data-theme="dark"] .skip{background:#141414;color:#FFFFFF}
 html[data-theme="dark"] footer{color:#F0F0F0;background:linear-gradient(160deg,#141414,#060606);border-top:1px solid #222222}
@@ -760,7 +760,7 @@ function init3d(){
   ringMat.color.setHex(document.documentElement.getAttribute('data-theme')==='dark'?0xd4d4d4:0x222222);
 
   var chip=new T.Group();
-  chip.add(new T.Mesh(new T.BoxGeometry(2.2,.36,2.2),new T.MeshStandardMaterial({color:0x222222,metalness:.3,roughness:.35})));
+  chip.add(new T.Mesh(new T.BoxGeometry(2.2,.36,2.2),new T.MeshStandardMaterial({color:0xffffff,metalness:.3,roughness:.35})));
   var core=new T.Mesh(new T.BoxGeometry(1.1,.4,1.1),new T.MeshStandardMaterial({color:0x0a0a0a,emissive:0x111111,emissiveIntensity:.9,metalness:.6,roughness:.2}));
   core.position.y=.03;chip.add(core);
   var pm=new T.MeshStandardMaterial({color:0x8a8a8a,metalness:.9,roughness:.2});
