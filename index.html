@@ -1,16 +1,16 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Venkata Manohar Goplar | Embedded Systems & IoT | B.Tech 2028</title>
 <meta name="description" content="Embedded Systems and IoT student in Hyderabad. Firmware, MQTT telemetry, greenhouse automation, edge AI and robotics projects.">
-<meta name="theme-color" content="#FFFFFF">
+<meta name="theme-color" content="#0B0B0B">
 <link rel="canonical" href="https://venkatamanohar369.github.io/">
 <meta property="og:title" content="Venkata Manohar Goplar | Embedded Systems & IoT">
 <meta property="og:description" content="Firmware, MQTT telemetry, greenhouse automation, edge AI and robotics projects.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://venkatamanohar369.github.io/user.jpg">
+<meta property="og:image" content="https://venkatamanohar369.github.io/user.jpg?v=755de9dd">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23111111%27/%3E%3Ctext x=%2732%27 y=%2742%27 font-size=%2728%27 font-family=%27Arial%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27white%27%3EVM%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,7 +18,7 @@
 <style>
 :root{
   --deep:#000000; --plum:#111111; --violet:#333333; --bright:#555555; --lav:#999999; --mist:#F0F0F0; --white:#FFFFFF; --bg:#F7F7F7;
-  --ink:#111111; --muted:#5F5F5F;
+  --ink:#111111; --muted:#5F5F5F; --outline:#000000;
   --display:"Sora","Segoe UI",Arial,sans-serif; --body:"DM Sans","Segoe UI",Arial,sans-serif; --mono:"JetBrains Mono",Consolas,monospace;
 }
 *{box-sizing:border-box}
@@ -226,11 +226,18 @@ footer{color:#111;background:linear-gradient(160deg,#F2F2F2,#E4E4E4)}
 footer h2{color:#111}
 footer a:not(.btn):not(.menu a){color:#111}
 footer small{color:#5F5F5F}
-.group{font:800 1.35rem/1.2 var(--display);margin:2.6rem 0 1rem;padding-bottom:.5rem;border-bottom:2px solid #111}
+.group{font:800 1.35rem/1.2 var(--display);margin:2.6rem 0 1rem;padding-bottom:.5rem;border-bottom:2px solid var(--outline)}
 .project.noimg{grid-template-columns:1fr}
 
+/* Thick monochrome outlines on all rounded boxes */
+.panel,.stats,.tilt,.about img,.edu-logo,.mailmenu .menu,.ph{border:2.5px solid var(--outline)}
+.ph,.skills .next{border-style:dashed;border-color:var(--outline)}
+.stats{overflow:hidden}
+.tags span,.facts li,.btn,.theme-btn,.chip-tag,.stick nav a.cta,.badge{border:2px solid var(--outline)}
+.logo img,.logo.noimg::before,.stick .mark img{border-color:var(--outline)}
+
 /* Theme toggle button */
-.theme-btn{display:inline-flex;align-items:center;gap:.38rem;padding:.28rem .72rem;border-radius:999px;border:1.5px solid #111;background:transparent;color:#111;font:500 .85rem/1.2 var(--body);cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .15s}
+.theme-btn{display:inline-flex;align-items:center;gap:.38rem;padding:.28rem .72rem;border-radius:999px;border:2px solid var(--outline);background:transparent;color:#111;font:500 .85rem/1.2 var(--body);cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .15s}
 .theme-btn:hover{background:#111;color:#fff}
 .theme-btn:active{transform:scale(.97)}
 .theme-btn svg{width:15px;height:15px;flex:none}
@@ -239,50 +246,48 @@ html[data-theme="dark"] .theme-btn .ic-moon{display:none}
 html[data-theme="dark"] .theme-btn .ic-sun{display:block}
 .stick .theme-btn{padding:.22rem .68rem;font-size:.82rem}
 
-/* Dark monochrome theme */
+/* Dark monochrome theme (default) */
 html[data-theme="dark"]{
   --deep:#000000; --plum:#F4F4F4; --violet:#D4D4D4; --bright:#FFFFFF; --lav:#6E6E6E; --mist:#1A1A1A; --white:#141414; --bg:#0B0B0B;
-  --ink:#F0F0F0; --muted:#A6A6A6;
+  --ink:#F0F0F0; --muted:#A6A6A6; --outline:#FFFFFF;
   color-scheme:dark;
 }
 html[data-theme="dark"] .hero{color:#F5F5F5;background:radial-gradient(60% 80% at 72% 45%,#222222 0%,#121212 55%,#050505 100%)}
 html[data-theme="dark"] .hero::before{background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px)}
 html[data-theme="dark"] .hero .sub{color:#B0B0B0}
 html[data-theme="dark"] .role,html[data-theme="dark"] .chip-tag{color:#CCCCCC}
-html[data-theme="dark"] .chip-tag{border-color:rgba(255,255,255,.35)}
 html[data-theme="dark"] .dot{background:#FFFFFF;box-shadow:0 0 0 0 rgba(255,255,255,.55)}
 html[data-theme="dark"] .hero-art{background:radial-gradient(closest-side,rgba(255,255,255,.08),transparent)}
 html[data-theme="dark"] .top nav a,html[data-theme="dark"] .stick nav a{color:#C8C8C8}
 html[data-theme="dark"] .top nav a:hover,html[data-theme="dark"] .stick nav a:hover,html[data-theme="dark"] .stick nav a.act,html[data-theme="dark"] .stick .mark{color:#FFFFFF}
-html[data-theme="dark"] .logo img,html[data-theme="dark"] .stick .mark img{border-color:#E5E5E5}
-html[data-theme="dark"] .logo.noimg::before{background:#222;color:#fff;border-color:#fff}
+html[data-theme="dark"] .logo.noimg::before{background:#222;color:#fff;border-color:var(--outline)}
 html[data-theme="dark"] .stick{background:rgba(12,12,12,.92);border-bottom:1px solid #2A2A2A}
-html[data-theme="dark"] .btn{color:#F0F0F0;border-color:#F0F0F0}
-html[data-theme="dark"] .btn.fill{background:#F0F0F0;color:#111111;border-color:#F0F0F0}
+html[data-theme="dark"] .btn{color:#F0F0F0;border-color:var(--outline)}
+html[data-theme="dark"] .btn.fill{background:#F0F0F0;color:#111111;border-color:var(--outline)}
 html[data-theme="dark"] .btn:hover{background:#D4D4D4;border-color:#D4D4D4;color:#111111}
-html[data-theme="dark"] .stick nav a.cta{background:#F0F0F0;color:#111111}
-html[data-theme="dark"] .stick nav a.cta:hover{background:#FFFFFF;color:#111111}
-html[data-theme="dark"] .theme-btn{border-color:#E5E5E5;color:#F0F0F0}
+html[data-theme="dark"] .stick nav a.cta{background:#F0F0F0;color:#111111;border-color:var(--outline)}
+html[data-theme="dark"] .stick nav a.cta:hover{background:#FFFFFF;color:#111111;border-color:var(--outline)}
+html[data-theme="dark"] .theme-btn{border-color:var(--outline);color:#F0F0F0}
 html[data-theme="dark"] .theme-btn:hover{background:#F0F0F0;color:#111111}
-html[data-theme="dark"] .panel{background:#141414;border-color:#2A2A2A;box-shadow:0 1px 0 rgba(255,255,255,.05) inset,0 2px 4px rgba(0,0,0,.4),0 14px 30px -10px rgba(0,0,0,.55),0 40px 60px -30px rgba(0,0,0,.6)}
+html[data-theme="dark"] .panel{background:#141414;border-color:var(--outline);box-shadow:0 1px 0 rgba(255,255,255,.05) inset,0 2px 4px rgba(0,0,0,.4),0 14px 30px -10px rgba(0,0,0,.55),0 40px 60px -30px rgba(0,0,0,.6)}
 html[data-theme="dark"] .tilt,html[data-theme="dark"] .about img{box-shadow:0 18px 30px -12px rgba(0,0,0,.65)}
 html[data-theme="dark"] .ph{background:repeating-linear-gradient(45deg,#1A1A1A,#1A1A1A 10px,#242424 10px,#242424 20px)}
-html[data-theme="dark"] .tags span{border-color:#333333}
+html[data-theme="dark"] .tags span{border-color:var(--outline)}
 html[data-theme="dark"] .cs div{border-top-color:#262626}
-html[data-theme="dark"] .badge{background:#F0F0F0;color:#111111}
-html[data-theme="dark"] .stats{background:#141414;border-color:#2A2A2A;box-shadow:0 2px 4px rgba(0,0,0,.4),0 14px 30px -10px rgba(0,0,0,.55),0 40px 60px -30px rgba(0,0,0,.6)}
+html[data-theme="dark"] .badge{background:#F0F0F0;color:#111111;border-color:var(--outline)}
+html[data-theme="dark"] .stats{background:#141414;border-color:var(--outline);box-shadow:0 2px 4px rgba(0,0,0,.4),0 14px 30px -10px rgba(0,0,0,.55),0 40px 60px -30px rgba(0,0,0,.6)}
 html[data-theme="dark"] .stats div{border-right-color:#262626}
-html[data-theme="dark"] .edu-logo{background:#FFFFFF;border-color:#333333}
-html[data-theme="dark"] .mailmenu .menu{background:#181818;border-color:#333333;box-shadow:0 18px 36px -12px rgba(0,0,0,.8)}
+html[data-theme="dark"] .edu-logo{background:#FFFFFF;border-color:var(--outline)}
+html[data-theme="dark"] .mailmenu .menu{background:#181818;border-color:var(--outline);box-shadow:0 18px 36px -12px rgba(0,0,0,.8)}
 html[data-theme="dark"] .skip{background:#141414;color:#FFFFFF}
 html[data-theme="dark"] footer{color:#F0F0F0;background:linear-gradient(160deg,#141414,#060606);border-top:1px solid #222222}
 html[data-theme="dark"] footer h2,html[data-theme="dark"] footer a:not(.btn):not(.menu a){color:#F0F0F0}
 html[data-theme="dark"] footer small{color:#A6A6A6}
-html[data-theme="dark"] .group{border-bottom-color:#E5E5E5}
+html[data-theme="dark"] .group{border-bottom-color:var(--outline)}
 @media (max-width:820px){html[data-theme="dark"] .stats div:nth-child(-n+2){border-bottom-color:#262626}}
 @media (prefers-reduced-motion:no-preference){html[data-theme="dark"] .dot{animation:pulse-dark 2s infinite}@keyframes pulse-dark{70%{box-shadow:0 0 0 .6rem rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}}
 </style>
-<script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}</script>
+<script>try{if(localStorage.getItem('theme')==='light')document.documentElement.removeAttribute('data-theme');}catch(e){}</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Venkata Manohar Goplar","url":"https://venkatamanohar369.github.io","address":{"@type":"PostalAddress","addressLocality":"Hyderabad","addressRegion":"Telangana","addressCountry":"IN"},"sameAs":["https://github.com/Venkatamanohar369","https://www.linkedin.com/in/venkata-manohar-goplar/"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"ACE Engineering College"},{"@type":"EducationalOrganization","name":"Mahaveer Institute of Science and Technology"}]}
 </script>
@@ -290,16 +295,16 @@ html[data-theme="dark"] .group{border-bottom-color:#E5E5E5}
 <body>
 <a class="skip" href="#projects">Skip to projects</a>
 <div class="prog" id="prog"></div>
-<div class="stick" id="stick"><div class="wrap"><a class="mark" href="#" aria-label="Back to top"><img src="user.jpg" alt="" width="36" height="36" onerror="this.style.display='none'"><span>Venkata Manohar Goplar</span></a>
-  <nav aria-label="Quick links"><a href="#projects">Projects</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a class="cta" href="#contact">Contact</a><button type="button" class="theme-btn" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode"><svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg><span class="theme-lbl">Dark</span></button></nav></div></div>
+<div class="stick" id="stick"><div class="wrap"><a class="mark" href="#" aria-label="Back to top"><img src="user.jpg?v=755de9dd" alt="" width="36" height="36" onerror="this.style.display='none'"><span>Venkata Manohar Goplar</span></a>
+  <nav aria-label="Quick links"><a href="#projects">Projects</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a class="cta" href="#contact">Contact</a><button type="button" class="theme-btn" data-theme-toggle aria-label="Switch to light mode" aria-pressed="true" title="Switch to light mode"><svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg><span class="theme-lbl">Light</span></button></nav></div></div>
 
 <header class="hero">
     <div class="wrap top">
     <a class="logo" href="#" aria-label="Venkata Manohar Goplar, back to top">
-      <img src="user.jpg" alt="Venkata Manohar Goplar" width="56" height="56" onerror="this.style.display='none';this.parentNode.classList.add('noimg')">
+      <img src="user.jpg?v=755de9dd" alt="Venkata Manohar Goplar" width="56" height="56" onerror="this.style.display='none';this.parentNode.classList.add('noimg')">
     </a>
     <nav aria-label="Sections">
-      <a href="#projects">Projects</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a><button type="button" class="theme-btn" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode"><svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg><span class="theme-lbl">Dark</span></button>
+      <a href="#projects">Projects</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a><button type="button" class="theme-btn" data-theme-toggle aria-label="Switch to light mode" aria-pressed="true" title="Switch to light mode"><svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg><span class="theme-lbl">Light</span></button>
     </nav>
   </div>
   <div class="wrap hero-grid">
@@ -494,7 +499,7 @@ html[data-theme="dark"] .group{border-bottom-color:#E5E5E5}
   <div class="wrap">
     <h2>About</h2>
     <div class="panel about" data-shape="square">
-      <figure><img src="user.jpg" alt="Venkata Manohar Goplar" loading="lazy"></figure>
+      <figure><img src="user.jpg?v=755de9dd" alt="Venkata Manohar Goplar" loading="lazy"></figure>
       <div class="about-text">
         <p class="pull">A camera, a Raspberry Pi and a conveyor belt rig: I like making small hardware do real work.</p>
         <p>I'm Manohar, a B.Tech CSE (IoT) student at ACE Engineering College, Hyderabad. I came in through a Diploma in ECE, so I've worked on a factory floor as well as in code. I do both.</p>
