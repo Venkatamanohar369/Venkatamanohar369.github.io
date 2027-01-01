@@ -42,7 +42,7 @@ a{color:inherit}
 .logo img{display:block;width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:center top;border:3px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.45),0 6px 16px rgba(0,0,0,.35);transition:transform .2s}
 .logo:hover img{transform:scale(1.06)}
 .logo.noimg::before{content:"VM";display:flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;border:3px solid #fff;background:var(--violet);color:#fff;font:800 1rem var(--display)}
-.top nav{display:flex;flex-wrap:wrap;gap:.25rem 1.4rem}
+.top nav{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem 1.25rem}
 .top nav a{text-decoration:none;font:500 .95rem var(--body);color:#DCD2FF}
 .top nav a:hover{color:#fff;text-decoration:underline}
 .hero-body{position:relative;z-index:2;padding-top:4rem;padding-bottom:5rem}
@@ -165,7 +165,7 @@ footer small{color:#B7A9E8}
 .stick .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.3rem 1.2rem;padding-top:.7rem;padding-bottom:.7rem}
 .stick .mark{display:flex;align-items:center;gap:.65rem;font:800 .95rem var(--display);color:#fff;text-decoration:none;letter-spacing:.01em}
 .stick .mark img{width:36px;height:36px;border-radius:50%;object-fit:cover;object-position:center top;border:2px solid #fff}
-.stick nav{display:flex;flex-wrap:wrap;gap:.2rem 1.2rem}
+.stick nav{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem 1.1rem}
 .stick nav a{color:#DCD2FF;text-decoration:none;font:500 .9rem var(--body)}
 .stick nav a:hover{color:#fff;text-decoration:underline}
 .skip{position:absolute;left:-999px;top:0;background:#fff;color:var(--plum);padding:.6rem 1rem;z-index:100;font-weight:700}
@@ -228,7 +228,61 @@ footer a:not(.btn):not(.menu a){color:#111}
 footer small{color:#5F5F5F}
 .group{font:800 1.35rem/1.2 var(--display);margin:2.6rem 0 1rem;padding-bottom:.5rem;border-bottom:2px solid #111}
 .project.noimg{grid-template-columns:1fr}
+
+/* Theme toggle button */
+.theme-btn{display:inline-flex;align-items:center;gap:.38rem;padding:.28rem .72rem;border-radius:999px;border:1.5px solid #111;background:transparent;color:#111;font:500 .85rem/1.2 var(--body);cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .15s}
+.theme-btn:hover{background:#111;color:#fff}
+.theme-btn:active{transform:scale(.97)}
+.theme-btn svg{width:15px;height:15px;flex:none}
+.theme-btn .ic-sun{display:none}
+html[data-theme="dark"] .theme-btn .ic-moon{display:none}
+html[data-theme="dark"] .theme-btn .ic-sun{display:block}
+.stick .theme-btn{padding:.22rem .68rem;font-size:.82rem}
+
+/* Dark monochrome theme */
+html[data-theme="dark"]{
+  --deep:#000000; --plum:#F4F4F4; --violet:#D4D4D4; --bright:#FFFFFF; --lav:#6E6E6E; --mist:#1A1A1A; --white:#141414; --bg:#0B0B0B;
+  --ink:#F0F0F0; --muted:#A6A6A6;
+  color-scheme:dark;
+}
+html[data-theme="dark"] .hero{color:#F5F5F5;background:radial-gradient(60% 80% at 72% 45%,#222222 0%,#121212 55%,#050505 100%)}
+html[data-theme="dark"] .hero::before{background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px)}
+html[data-theme="dark"] .hero .sub{color:#B0B0B0}
+html[data-theme="dark"] .role,html[data-theme="dark"] .chip-tag{color:#CCCCCC}
+html[data-theme="dark"] .chip-tag{border-color:rgba(255,255,255,.35)}
+html[data-theme="dark"] .dot{background:#FFFFFF;box-shadow:0 0 0 0 rgba(255,255,255,.55)}
+html[data-theme="dark"] .hero-art{background:radial-gradient(closest-side,rgba(255,255,255,.08),transparent)}
+html[data-theme="dark"] .top nav a,html[data-theme="dark"] .stick nav a{color:#C8C8C8}
+html[data-theme="dark"] .top nav a:hover,html[data-theme="dark"] .stick nav a:hover,html[data-theme="dark"] .stick nav a.act,html[data-theme="dark"] .stick .mark{color:#FFFFFF}
+html[data-theme="dark"] .logo img,html[data-theme="dark"] .stick .mark img{border-color:#E5E5E5}
+html[data-theme="dark"] .logo.noimg::before{background:#222;color:#fff;border-color:#fff}
+html[data-theme="dark"] .stick{background:rgba(12,12,12,.92);border-bottom:1px solid #2A2A2A}
+html[data-theme="dark"] .btn{color:#F0F0F0;border-color:#F0F0F0}
+html[data-theme="dark"] .btn.fill{background:#F0F0F0;color:#111111;border-color:#F0F0F0}
+html[data-theme="dark"] .btn:hover{background:#D4D4D4;border-color:#D4D4D4;color:#111111}
+html[data-theme="dark"] .stick nav a.cta{background:#F0F0F0;color:#111111}
+html[data-theme="dark"] .stick nav a.cta:hover{background:#FFFFFF;color:#111111}
+html[data-theme="dark"] .theme-btn{border-color:#E5E5E5;color:#F0F0F0}
+html[data-theme="dark"] .theme-btn:hover{background:#F0F0F0;color:#111111}
+html[data-theme="dark"] .panel{background:#141414;border-color:#2A2A2A;box-shadow:0 1px 0 rgba(255,255,255,.05) inset,0 2px 4px rgba(0,0,0,.4),0 14px 30px -10px rgba(0,0,0,.55),0 40px 60px -30px rgba(0,0,0,.6)}
+html[data-theme="dark"] .tilt,html[data-theme="dark"] .about img{box-shadow:0 18px 30px -12px rgba(0,0,0,.65)}
+html[data-theme="dark"] .ph{background:repeating-linear-gradient(45deg,#1A1A1A,#1A1A1A 10px,#242424 10px,#242424 20px)}
+html[data-theme="dark"] .tags span{border-color:#333333}
+html[data-theme="dark"] .cs div{border-top-color:#262626}
+html[data-theme="dark"] .badge{background:#F0F0F0;color:#111111}
+html[data-theme="dark"] .stats{background:#141414;border-color:#2A2A2A;box-shadow:0 2px 4px rgba(0,0,0,.4),0 14px 30px -10px rgba(0,0,0,.55),0 40px 60px -30px rgba(0,0,0,.6)}
+html[data-theme="dark"] .stats div{border-right-color:#262626}
+html[data-theme="dark"] .edu-logo{background:#FFFFFF;border-color:#333333}
+html[data-theme="dark"] .mailmenu .menu{background:#181818;border-color:#333333;box-shadow:0 18px 36px -12px rgba(0,0,0,.8)}
+html[data-theme="dark"] .skip{background:#141414;color:#FFFFFF}
+html[data-theme="dark"] footer{color:#F0F0F0;background:linear-gradient(160deg,#141414,#060606);border-top:1px solid #222222}
+html[data-theme="dark"] footer h2,html[data-theme="dark"] footer a:not(.btn):not(.menu a){color:#F0F0F0}
+html[data-theme="dark"] footer small{color:#A6A6A6}
+html[data-theme="dark"] .group{border-bottom-color:#E5E5E5}
+@media (max-width:820px){html[data-theme="dark"] .stats div:nth-child(-n+2){border-bottom-color:#262626}}
+@media (prefers-reduced-motion:no-preference){html[data-theme="dark"] .dot{animation:pulse-dark 2s infinite}@keyframes pulse-dark{70%{box-shadow:0 0 0 .6rem rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}}
 </style>
+<script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Venkata Manohar Goplar","url":"https://venkatamanohar369.github.io","address":{"@type":"PostalAddress","addressLocality":"Hyderabad","addressRegion":"Telangana","addressCountry":"IN"},"sameAs":["https://github.com/Venkatamanohar369","https://www.linkedin.com/in/venkata-manohar-goplar/"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"ACE Engineering College"},{"@type":"EducationalOrganization","name":"Mahaveer Institute of Science and Technology"}]}
 </script>
@@ -237,7 +291,7 @@ footer small{color:#5F5F5F}
 <a class="skip" href="#projects">Skip to projects</a>
 <div class="prog" id="prog"></div>
 <div class="stick" id="stick"><div class="wrap"><a class="mark" href="#" aria-label="Back to top"><img src="user.jpg" alt="" width="36" height="36" onerror="this.style.display='none'"><span>Venkata Manohar Goplar</span></a>
-  <nav aria-label="Quick links"><a href="#projects">Projects</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a class="cta" href="#contact">Contact</a></nav></div></div>
+  <nav aria-label="Quick links"><a href="#projects">Projects</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a class="cta" href="#contact">Contact</a><button type="button" class="theme-btn" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode"><svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg><span class="theme-lbl">Dark</span></button></nav></div></div>
 
 <header class="hero">
     <div class="wrap top">
@@ -245,7 +299,7 @@ footer small{color:#5F5F5F}
       <img src="user.jpg" alt="Venkata Manohar Goplar" width="56" height="56" onerror="this.style.display='none';this.parentNode.classList.add('noimg')">
     </a>
     <nav aria-label="Sections">
-      <a href="#projects">Projects</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+      <a href="#projects">Projects</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a><button type="button" class="theme-btn" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode"><svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg><span class="theme-lbl">Dark</span></button>
     </nav>
   </div>
   <div class="wrap hero-grid">
@@ -549,6 +603,35 @@ footer small{color:#5F5F5F}
 </footer>
 
 <script>
+/* Theme toggle (light default, persists in localStorage) */
+(function(){
+  var root=document.documentElement;
+  var meta=document.querySelector('meta[name="theme-color"]');
+  var btns=document.querySelectorAll('[data-theme-toggle]');
+  function sync(dark){
+    if(meta)meta.setAttribute('content',dark?'#0B0B0B':'#FFFFFF');
+    btns.forEach(function(b){
+      var label=dark?'Switch to light mode':'Switch to dark mode';
+      b.setAttribute('aria-label',label);
+      b.setAttribute('aria-pressed',dark?'true':'false');
+      b.setAttribute('title',label);
+      var lbl=b.querySelector('.theme-lbl');
+      if(lbl)lbl.textContent=dark?'Light':'Dark';
+    });
+    if(window.__apply3dTheme)window.__apply3dTheme(dark);
+  }
+  function setTheme(dark){
+    if(dark)root.setAttribute('data-theme','dark');
+    else root.removeAttribute('data-theme');
+    try{localStorage.setItem('theme',dark?'dark':'light');}catch(e){}
+    sync(dark);
+  }
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){setTheme(root.getAttribute('data-theme')!=='dark');});
+  });
+  sync(root.getAttribute('data-theme')==='dark');
+})();
+
 /* Card tilt */
 (function(){
   var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -637,7 +720,8 @@ function init3d(){
   var glow=new T.PointLight(0xffffff,2.4,34);glow.position.set(-6,3,3);scene.add(glow);
   var g=new T.Group();g.rotation.x=.12;scene.add(g);
 
-  g.add(new T.Mesh(new T.CylinderGeometry(4.6,4.6,.2,96),new T.MeshStandardMaterial({color:0xbdbdbd,metalness:.85,roughness:.3})));
+  var waferMat=new T.MeshStandardMaterial({color:0xbdbdbd,metalness:.85,roughness:.3});
+  g.add(new T.Mesh(new T.CylinderGeometry(4.6,4.6,.2,96),waferMat));
 
   var pts=[],gap=.4,s=.33,i,j;
   for(i=-11;i<=11;i++)for(j=-11;j<=11;j++){var px=i*gap,pz=j*gap;if(Math.sqrt(px*px+pz*pz)<4.15)pts.push([px,pz]);}
@@ -646,11 +730,29 @@ function init3d(){
   var base=[],dist=[],hi=new T.Color(0xffffff);
   pts.forEach(function(p,k){o.position.set(p[0],.13,p[1]);o.updateMatrix();im.setMatrixAt(k,o.matrix);var c=new T.Color(shades[Math.floor(Math.random()*shades.length)]);base.push(c);dist.push(Math.sqrt(p[0]*p[0]+p[1]*p[1]));im.setColorAt(k,c);});
   im.instanceColor.needsUpdate=true;g.add(im);
-  var ring=new T.Mesh(new T.TorusGeometry(4.62,.05,12,128),new T.MeshBasicMaterial({color:0x222222}));ring.rotation.x=Math.PI/2;ring.position.y=.1;g.add(ring);
-  var hc=document.createElement('canvas');hc.width=hc.height=256;var hx=hc.getContext('2d'),gr=hx.createRadialGradient(128,128,10,128,128,128);
-  gr.addColorStop(0,'rgba(0,0,0,.55)');gr.addColorStop(1,'rgba(0,0,0,0)');hx.fillStyle=gr;hx.fillRect(0,0,256,256);
-  var halo=new T.Mesh(new T.PlaneGeometry(11,11),new T.MeshBasicMaterial({map:new T.CanvasTexture(hc),transparent:true,depthWrite:false,blending:T.NormalBlending}));
+  var ringMat=new T.MeshBasicMaterial({color:0x222222});
+  var ring=new T.Mesh(new T.TorusGeometry(4.62,.05,12,128),ringMat);ring.rotation.x=Math.PI/2;ring.position.y=.1;g.add(ring);
+  var hc=document.createElement('canvas');hc.width=hc.height=256;var hx=hc.getContext('2d');
+  var haloTex=new T.CanvasTexture(hc);
+  var haloMat=new T.MeshBasicMaterial({map:haloTex,transparent:true,depthWrite:false,blending:T.NormalBlending});
+  var halo=new T.Mesh(new T.PlaneGeometry(11,11),haloMat);
   halo.rotation.x=-Math.PI/2;halo.position.y=-.4;scene.add(halo);
+  function paintHalo(dark){
+    hx.clearRect(0,0,256,256);
+    var gr=hx.createRadialGradient(128,128,10,128,128,128);
+    if(dark){gr.addColorStop(0,'rgba(255,255,255,.28)');gr.addColorStop(1,'rgba(255,255,255,0)');haloMat.blending=T.AdditiveBlending;}
+    else{gr.addColorStop(0,'rgba(0,0,0,.55)');gr.addColorStop(1,'rgba(0,0,0,0)');haloMat.blending=T.NormalBlending;}
+    hx.fillStyle=gr;hx.fillRect(0,0,256,256);haloTex.needsUpdate=true;haloMat.needsUpdate=true;
+  }
+  window.__apply3dTheme=function(dark){
+    waferMat.color.setHex(dark?0x2b2b2b:0xbdbdbd);
+    ringMat.color.setHex(dark?0xd4d4d4:0x222222);
+    paintHalo(dark);
+    if(still)r.render(scene,cam);
+  };
+  paintHalo(document.documentElement.getAttribute('data-theme')==='dark');
+  waferMat.color.setHex(document.documentElement.getAttribute('data-theme')==='dark'?0x2b2b2b:0xbdbdbd);
+  ringMat.color.setHex(document.documentElement.getAttribute('data-theme')==='dark'?0xd4d4d4:0x222222);
 
   var chip=new T.Group();
   chip.add(new T.Mesh(new T.BoxGeometry(2.2,.36,2.2),new T.MeshStandardMaterial({color:0x222222,metalness:.3,roughness:.35})));
